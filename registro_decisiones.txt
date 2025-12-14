@@ -1,0 +1,52 @@
+REGISTRO DE DECISIONES
+======================================================================
+
+Timestamp: 2025-12-13 23:52:21
+Rol: Gerente de Proyecto
+Fase: Planeación Estratégica
+Decisión: Definir MVP con clasificación binaria de riesgo clínico
+Justificación: Prototipo académico con métricas de recall > 0.85 por contexto médico crítico
+----------------------------------------------------------------------
+
+Timestamp: 2025-12-13 23:52:21
+Rol: Científico de Datos
+Fase: Análisis de Datos
+Decisión: Aplicar imputación por mediana/moda y normalización estándar
+Justificación: Minimiza pérdida de información y evita sesgos por valores ausentes
+----------------------------------------------------------------------
+
+Timestamp: 2025-12-13 23:52:21
+Rol: Ingeniero de Software
+Fase: Preparación de Datos
+Decisión: Implementar pipeline de preprocesamiento reproducible con ColumnTransformer
+Justificación: Garantiza consistencia entre entrenamiento y producción
+----------------------------------------------------------------------
+
+Timestamp: 2025-12-13 23:52:21
+Rol: Científico de Datos
+Fase: Diseño del Modelo
+Decisión: Red neuronal [32, 16] con dropout 0.2 y optimizador Adam
+Justificación: Balance entre capacidad de aprendizaje y prevención de overfitting
+----------------------------------------------------------------------
+
+Timestamp: 2025-12-13 23:52:45
+Rol: Responsable de Ética
+Fase: Evaluación Ética
+Decisión: Requiere mejoras en recall y supervisión humana obligatoria
+Justificación: Los falsos negativos representan riesgo crítico para seguridad del paciente
+----------------------------------------------------------------------
+
+Timestamp: 2025-12-13 23:52:45
+Rol: Usuario Final (Personal Clínico)
+Fase: Evaluación de Usabilidad
+Decisión: Sistema requiere interfaz clara con advertencias explícitas de limitaciones
+Justificación: Personal médico necesita comprender nivel de confianza y restricciones
+----------------------------------------------------------------------
+
+Timestamp: 2025-12-13 23:52:45
+Rol: Gerente de Proyecto
+Fase: Decisión Final
+Decisión: ✅ Aprobar con restricciones (supervisión humana obligatoria)
+Justificación: Métricas cumplen umbrales mínimos con medidas de mitigación apropiadas
+----------------------------------------------------------------------
+
